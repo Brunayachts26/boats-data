@@ -31,7 +31,7 @@
       "OriginalPrice": "589000 USD",
       "Price": "589000.00 USD",
       "PriceHideInd": false,
-      "EmbeddedVideoPresent": false,
+      "EmbeddedVideoPresent": true,
       "Image360PhotoPresent": false,
       "ImmersiveTourPresent": false,
       "BoatLocation": {
@@ -200,15 +200,32 @@
       "GeneralBoatDescription": [
         "2022 Yellowfin 42 Offshore<p style=\"font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\" id=\"isPasted\">Unique opportunity to acquire one of the last Wylie Nagler-built Yellowfin 42 Offshores in pristine condition. Owned by a multiple-Yellowfin owner, this 42 has been thoughtfully outfitted with everything you need and nothing you don’t.</p><p style=\"font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\">Finished in a super-clean Ice Blue and powered by the highly desirable triple Yamaha 425 XTOs with less than 150 hours, this particular 42 Offshore has been lightly used, always lift-kept, and exceptionally well cared for.</p><p style=\"font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\">Highlights include dual Garmin 8624 displays, 12kW open-array radar, dual-row seating, new custom upholstery, cabin A/C, bow thruster, solid-glass windshield, Gemlux carbon outriggers, side dive door, aft bait station with refrigerator, and a massive JL Audio system.</p><p style=\"font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\">A rare opportunity to own a low-hour, properly equipped 42 Offshore with the right power, options, and ownership history.</p><p style=\"font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\">Notable Features & Equipment:</p><ul> <li><p>Triple Yamaha 425 XTO outboards with less than 150 hours (under warranty)</p></li> <li><p>Dual Garmin 8624 MFD</p></li> <li><p>Garmin 12kW open-array radar</p></li> <li><p>Dual-row helm seating</p></li> <li><p>New custom upholstery</p></li> <li><p>Solid-glass windshield</p></li> <li><p>Bow thruster</p></li> <li><p>Air-conditioned cabin</p></li> <li><p>Massive JL Audio sound system</p></li> <li><p>Gemlux carbon-fiber outriggers</p></li> <li><p>Side dive door</p></li> <li><p>Aft bait station</p></li> <li><p>Aft refrigerator</p></li></ul><p style=\"font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);\">With extremely low hours, warranty remaining on her Yamaha 425 XTOs, and a desirable combination of fishing and cruising options, this represents a turn-key opportunity for a buyer looking for one of the premier large center consoles on the market.</p><p style=\"orphans: 2; text-align: start; text-indent: 0px; widows: 2;\"><span style=\"font-weight: 400;\">Showings </span>available<span style=\"font-weight: 400;\"> by appointment only in Naples, FL.</span></p>"
       ],
+      "Videos": {
+        "title": [
+          "Yellowfin 42 running in Naples, FL"
+        ],
+        "desc": [
+          ""
+        ],
+        "thumbnailUrl": [
+          "https://images.boatsgroup.com/resize/1/79/85/10357985_20261005215704000.jpg"
+        ],
+        "url": [
+          "https://images.boats.com/videos/1/79/85/10357985_20261005215704000.mp4"
+        ]
+      },
       "BoatClassCode": [
         "Center Consoles",
-        "Sports Fishing Boats",
-        "Saltwater Fishing"
+        "Saltwater Fishing",
+        "Sports Fishing Boats"
+      ],
+      "EmbeddedVideo": [
+        "https://images.boats.com/videos/1/79/85/10357985_20261005215704000.mp4|Yellowfin 42 running in Naples, FL"
       ],
       "BoatClassCodeNoCaseAlnumOnly": [
         "Center Consoles",
-        "Sports Fishing Boats",
-        "Saltwater Fishing"
+        "Saltwater Fishing",
+        "Sports Fishing Boats"
       ],
       "AdditionalDetailDescription": [
         "<strong>Disclaimer</strong><br><p>The Company offers the details of this vessel in good faith but cannot guarantee or warrant the accuracy of this information nor warrant the condition of the vessel. A buyer should instruct his agents, or his surveyors, to investigate such details as the buyer desires validated. This vessel is offered subject to prior sale, price change, or withdrawal without notice.</p>"
